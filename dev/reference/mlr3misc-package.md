@@ -31,3 +31,8 @@ Authors:
 
 - Patrick Schratz <patrick.schratz@gmail.com>
   ([ORCID](https://orcid.org/0000-0003-0748-6624))
+
+Other contributors:
+
+- Maximilian Mücke <muecke.maximilian@gmail.com>
+  ([ORCID](https://orcid.org/0009-0000-9432-9795)) \[contributor\]
