@@ -15,7 +15,6 @@
 #' @param upper (`integer(1)`)\cr
 #'   Upper bound.
 #' @return (integer()) with only values in `[lower, upper]`.
-#' @useDynLib mlr3misc c_keep_in_bounds
 #' @export
 #' @examples
 #' keep_in_bounds(sample(20), 5, 10)
@@ -23,5 +22,5 @@ keep_in_bounds = function(x, lower, upper) {
   assert_integer(x)
   lower = assert_int(lower, coerce = TRUE)
   upper = assert_int(upper, coerce = TRUE)
-  .Call(c_keep_in_bounds, x, lower, upper, PACKAGE = "mlr3misc")
+  .Call(c_keep_in_bounds, x, lower, upper)
 }
