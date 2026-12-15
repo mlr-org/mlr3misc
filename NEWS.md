@@ -1,5 +1,7 @@
 # mlr3misc (development version)
 
+* perf: `remove_named()` is now faster for vectors and lists.
+
 # mlr3misc 0.24.0
 
 * chore: mlr3misc now requires R >= 3.5.0.

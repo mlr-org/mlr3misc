@@ -11,7 +11,7 @@ remove_named = function(x, nn) {
 #' @export
 remove_named.default = function(x, nn) {
   assert_vector(x, names = "unique")
-  x[setdiff(names(x), nn)]
+  x[names(x) %nin% nn]
 }
 
 #' @export
