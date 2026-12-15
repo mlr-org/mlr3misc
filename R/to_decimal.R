@@ -12,9 +12,8 @@
 #'
 #' @return (`integer(1)`).
 #'
-#' @useDynLib mlr3misc c_to_decimal
 #' @export
 to_decimal = function(bits) {
   bits = as.logical(bits)
-  .Call(c_to_decimal, bits, PACKAGE = "mlr3misc")
+  .Call(c_to_decimal, bits)
 }

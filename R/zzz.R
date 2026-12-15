@@ -6,6 +6,7 @@
 #' @importFrom digest digest
 #' @importFrom methods formalArgs hasArg
 #' @importFrom utils capture.output
+#' @useDynLib mlr3misc, .registration = TRUE
 "_PACKAGE"
 
 .onLoad = function(libname, pkgname) {

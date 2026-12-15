@@ -33,9 +33,8 @@ which_min = function(x, ties_method = "random", na_rm = FALSE) {
 }
 
 #' @rdname which_min
-#' @useDynLib mlr3misc c_which_max
 #' @export
 which_max = function(x, ties_method = "random", na_rm = FALSE) {
   assert_flag(na_rm)
-  .Call(c_which_max, x, ties_method, na_rm, PACKAGE = "mlr3misc")
+  .Call(c_which_max, x, ties_method, na_rm)
 }

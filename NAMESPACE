@@ -208,7 +208,4 @@ importFrom(utils,
   removeSource,
   tail
 )
-useDynLib(mlr3misc,c_count_missing)
-useDynLib(mlr3misc,c_keep_in_bounds)
-useDynLib(mlr3misc,c_to_decimal)
-useDynLib(mlr3misc,c_which_max)
+useDynLib(mlr3misc, .registration = TRUE)
