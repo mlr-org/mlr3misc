@@ -24,6 +24,13 @@ test_that("insert_named.list", {
   expect_equal(x[["b"]], 2)
 })
 
+test_that("remove_named.default with duplicated and unknown names", {
+  x = list(a = 1, b = 2, c = 3)
+  expect_identical(remove_named(x, c("b", "z", "b")), list(a = 1, c = 3))
+  expect_identical(remove_named(x, "z"), x)
+  expect_list(remove_named(x, names(x)), len = 0L)
+})
+
 test_that("insert_named.environment", {
   x = list2env(named_list(letters[1:3], 1))
   x = insert_named(x, list(d = 1))
